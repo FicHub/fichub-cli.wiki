@@ -4,3 +4,6 @@ To install fichub-cli, please refer to the [Readme](https://github.com/FicHub/fi
 
 To install plugins, refer to the [Readme:Plugins](https://github.com/FicHub/fichub-cli#plugins)
 
+## Debugging
+
+Using the `--log` option will save the logfile in the current directory which is very essential during debugging. Please attach the logfile when creating an [issue.](https://github.com/FicHub/fichub-cli/issues)
