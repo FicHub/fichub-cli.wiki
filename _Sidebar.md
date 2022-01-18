@@ -1,1 +1,1 @@
-* [[Authoring Plugins]]
+* [[Plugins]]
