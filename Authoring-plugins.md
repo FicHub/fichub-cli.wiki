@@ -26,4 +26,4 @@
 
 - Add `fichub-cli` version to the "install_requires" parameter in the `setup.py`
 
-- Ask the project maintainer for help if you run into any problems by creating a [discussion](https://github.com/FicHub/fichub-cli/discussions) or contacting them directly if need be.
+- Ask the project maintainer for help if you run into any problems by creating a [discussion](https://github.com/FicHub/fichub-cli/discussions) or contacting them directly if necessary.
