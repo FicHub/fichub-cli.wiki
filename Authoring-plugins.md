@@ -26,4 +26,6 @@
 
 - Add `fichub-cli` version to the "install_requires" parameter in the `setup.py`
 
+- To reuse code from `fichub-cli` in your plugin, import using: `from fichub_cli.utils.processing import check_url`
+
 - Ask the project maintainer for help if you run into any problems by creating a [discussion](https://github.com/FicHub/fichub-cli/discussions) or contacting them directly if necessary.
