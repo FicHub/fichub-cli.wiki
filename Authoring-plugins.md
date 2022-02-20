@@ -28,4 +28,7 @@
 
 - To reuse code from `fichub-cli` in your plugin, import using: `from fichub_cli.utils.processing import check_url`
 
+- You can also import any class from the core cli and inherit & override the functions according to your needs.
+  - [fichub-cli-metadata](https://github.com/fichub-cli-contrib/fichub-cli-metadata) implemented this in its [fichub.py](https://github.com/fichub-cli-contrib/fichub-cli-metadata/blob/main/fichub_cli_metadata/utils/fichub.py) to import `Fichub` class from the core cli and override the `get_fic_metadata()` function with code necessary for the plugin.
+
 - Ask the project maintainer for help if you run into any problems by creating a [discussion](https://github.com/FicHub/fichub-cli/discussions) or contacting them directly if necessary.
